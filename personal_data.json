@@ -1,0 +1,62 @@
+[
+  [
+    "What is my name?",
+    "Your name is Sanjai S."
+  ],
+  [
+    "Tell me my full name.",
+    "Your name is Sanjai S."
+  ],
+  [
+    "What degree am I studying?",
+    "You are studying B.E. Computer Science and Engineering."
+  ],
+  [
+    "Which college i studying?",
+    "You study at Kathir College of Engineering."
+  ],
+  [
+    "What is my CGPA?",
+    "Your stated CGPA is 8."
+  ],
+  [
+    "What is my HSC percentage?",
+    "Your stated HSC percentage is 75 percent."
+  ],
+  [
+    "What are my study years?",
+    "Your stated study period is June 2024 to May 2028."
+  ],
+  [
+    "Which programming languages do I know?",
+    "Your listed programming languages are C, C++, Java, Python, SQL and JavaScript."
+  ],
+  [
+    "What web technologies have I listed?",
+    "You have listed React.js, Node.js and Express.js."
+  ],
+  [
+    "Which databases have I listed?",
+    "You have listed MongoDB and MySQL."
+  ],
+  [
+    "Which tools do I use?",
+    "You have listed VS Code, Git, GitHub, Android Studio and Figma."
+  ],
+  [
+    "What projects have I worked on?",
+    "Your projects include Agriculture Using AI, Traffic Management and Online Shopping."
+  ],
+  [
+    "What is my agriculture project?",
+    "You worked on an Agriculture Using AI project."
+  ],
+  [
+    "What extracurricular activity have I mentioned?",
+    "You have mentioned playing football in your college team."
+  ],
+  [
+    "What career am I interested in?",
+    "You have explored software engineering and full-stack development."
+  ]
+]
